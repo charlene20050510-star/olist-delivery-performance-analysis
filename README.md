@@ -8,6 +8,14 @@
 
 在儀表板左下圖點選「31–45 天」，右下圖會同步標出該組低評率（73.18%）。再點「46–60 天」，比較兩組的低評筆數與比例。
 
+## Dashboard Preview
+
+[![Olist Delivery Performance Dashboard](04_Tableau/Olist_Delivery_Dashboard.png)](https://public.tableau.com/views/OlistE-commerceDeliveryPerformanceCustomerReviewAnalysis/1)
+
+**點擊圖片即可開啟 Tableau 互動式儀表板。**
+
+[下載 PDF 版本](04_Tableau/Olist_Delivery_Dashboard.pdf)
+
 ## 分析問題
 
 等候時間相近時，超過預估日期才送達的訂單，低評率高出多少？我先按下單到收貨的日曆天數分組，再比較配送狀態。四組的逾期低評率都較高，其中 22 天以上組相差 51.02 個百分點。
